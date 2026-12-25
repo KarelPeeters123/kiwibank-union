@@ -109,6 +109,16 @@ td { color: #545f57; }
 .support-item h3 { margin-bottom: 4px; font-size: 16px; letter-spacing: -.3px; }
 .support-item p { max-width: 440px; margin-bottom: 0; color: #647068; font-size: 12px; line-height: 1.65; }
 .support-symbol { color: #79907e; text-align: right; font-size: 19px; }
+.signup-section { padding: 82px 0 86px; background: #f0eee7; }
+.signup-inner { display: grid; grid-template-columns: .8fr 1.2fr; column-gap: clamp(32px, 7vw, 92px); align-items: start; }
+.signup-heading { position: sticky; top: 24px; }
+.aeiou-list { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; border-top: 1px solid #d8d6ce; }
+.aeiou-step { display: grid; grid-template-columns: 48px 1fr; gap: 17px; align-items: start; padding: 19px 0; border-bottom: 1px solid #d8d6ce; }
+.aeiou-letter { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--ink); color: white; font: 800 17px var(--font-display); }
+.aeiou-step h3 { margin: 1px 0 4px; font-size: 16px; }
+.aeiou-step p { max-width: 550px; margin: 0; color: #647068; font-size: 12px; line-height: 1.65; }
+.signup-reminder { grid-column: 2; margin: 18px 0 0; padding: 13px 15px; border-left: 2px solid var(--red); background: rgba(255,255,255,.55); color: #59645d; font-size: 11px; line-height: 1.6; }
+.signup-reminder strong { color: var(--ink); }
 .join-section { padding: 86px 32px 50px; }
 .join-panel { position: relative; width: 100%; min-height: 340px; margin: auto; padding: 57px clamp(28px, 6vw, 80px); overflow: hidden; border-radius: 8px; background: var(--red); color: white; }
 .join-panel::after { content: ''; position: absolute; top: -185px; right: -70px; width: 460px; height: 460px; border: 1px solid rgba(255,255,255,.23); border-radius: 50%; box-shadow: 0 0 0 55px rgba(255,255,255,.05), 0 0 0 110px rgba(255,255,255,.04); }
@@ -129,6 +139,9 @@ td { color: #545f57; }
   .feature-card { grid-template-columns: 1fr; gap: 24px; padding: 30px; }
   .support-inner { grid-template-columns: 1fr; gap: 23px; }
   .support-heading { margin-bottom: 0; }
+  .signup-inner { grid-template-columns: 1fr; gap: 22px; }
+  .signup-heading { position: static; margin-bottom: 0; }
+  .signup-reminder { grid-column: 1; }
 }
 @media (max-width: 600px) {
   .site-header { min-height: 70px; padding-right: 14px; padding-left: 14px; }
@@ -157,6 +170,9 @@ td { color: #545f57; }
   .rate-example span { font-size: 9px; }
   .rate-example strong small { font-size: 9px; }
   .support-section { padding: 65px 0; }
+  .signup-section { padding: 62px 0; }
+  .aeiou-step { grid-template-columns: 39px 1fr; gap: 12px; padding: 16px 0; }
+  .aeiou-letter { width: 34px; height: 34px; font-size: 15px; }
   .support-item { grid-template-columns: 24px 1fr 20px; gap: 12px; }
   .join-section { padding: 57px 14px 38px; }
   .join-panel { min-height: auto; padding: 42px 24px; }
